@@ -1,1 +1,6 @@
 Welcome to the saarisms wiki!
+
+If there are newer changes on git server, to get changes in local copy do:
+git pull origin master
+
+git pull is branch specific. If I have multiple branch I have to do it on each.
