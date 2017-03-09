@@ -4,3 +4,13 @@ If there are newer changes on git server, to get changes in local copy do:
 git pull origin master
 
 git pull is branch specific. If I have multiple branch I have to do it on each.
+
+
+Ref:
+
+https://github.com/nicolashery/mac-dev-setup
+https://github.com/donnemartin/dev-setup
+
+http://www.stuartellis.name/articles/mac-setup/
+
+https://github.com/adobe-fonts
